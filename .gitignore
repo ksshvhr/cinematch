@@ -19,6 +19,7 @@ htmlcov/
 *.backup
 *.sqlite*
 /backups/
+/evidence/
 
 # Generated coursework reports
 /coursework/seminar13/evidence/
